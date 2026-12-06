@@ -40,7 +40,7 @@ export default async function HowItWorksPage({ params }: PageProps<"/[locale]/ho
           <ul className="mt-12 grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
             {documents.map((d, i) => (
               <li key={d.name} className="bg-paper p-7 lg:p-8">
-                <p className="eyebrow text-beacon">{pad(i + 1)}</p>
+                <p className="eyebrow text-beacon-ink">{pad(i + 1)}</p>
                 <h3 className="mt-4 text-2xl leading-tight">{d.name}</h3>
                 <p className="mt-1 font-display text-ink/75 italic">{d.local}</p>
                 <p className="mt-4 text-[0.9375rem] leading-relaxed text-ink/75">{d.note}</p>
@@ -62,7 +62,7 @@ export default async function HowItWorksPage({ params }: PageProps<"/[locale]/ho
                   <th scope="row" className="py-5 pr-6 align-top font-normal text-ink/85">
                     {c.item}
                   </th>
-                  <td className={`py-5 text-right align-top font-display text-xl ${c.who === "Huurbaken" ? "text-beacon" : "text-ink"}`}>{c.who}</td>
+                  <td className={`py-5 text-right align-top font-display text-xl ${c.who === "Huurbaken" ? "text-beacon-ink" : "text-ink"}`}>{c.who}</td>
                 </tr>
               ))}
             </tbody>

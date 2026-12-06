@@ -1,18 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-  --color-ink: #161613;
-  --color-night: #1c1a17;
-  --color-night-deep: #141311;
-  --color-paper: #efebe3;
-  --color-sand: #e7e1d6;
-  --color-stone: #e2dcd0;
-  --color-beacon: #b83b25;
-  --color-beacon-dark: #9a2f1d;
-  --color-ember: #e58a6a;
-  --color-muted: #5f5b54;
-  --color-line: rgb(22 22 19 / 0.15);
-  --color-line-light: rgb(239 235 227 / 0.16);
+  --color-ink: #141210;
+  --color-night: #0f0d0a;
+  --color-night-deep: #0a0907;
+  --color-paper: #ffffff;
+  --color-sand: #fff9ec;
+  --color-stone: #fff0c9;
+  --color-beacon: #f2c230;
+  --color-beacon-dark: #e3a912;
+  --color-beacon-ink: #8f6600;
+  --color-on-beacon: #141210;
+  --color-ember: #ffd24a;
+  --color-muted: #5e5a52;
+  --color-error: #b3261e;
+  --color-line: rgb(20 18 16 / 0.15);
+  --color-line-light: rgb(255 255 255 / 0.16);
 
   --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
 }
@@ -41,7 +44,7 @@
     @apply bg-night text-paper;
   }
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-beacon;
+    @apply outline-2 outline-offset-2 outline-beacon-ink;
   }
   h1,
   h2,
@@ -85,6 +88,19 @@
 @utility display-md {
   @apply font-display leading-[1.04] tracking-normal;
   font-size: clamp(2.25rem, 4vw, 3.75rem);
+}
+
+/* metallic gold for primary buttons; text on it is always dark */
+@utility btn-gold {
+  background-color: var(--color-beacon);
+  background-image: linear-gradient(135deg, #fbe08a 0%, var(--color-beacon) 45%, var(--color-beacon-dark) 100%);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.55),
+    0 8px 22px -10px rgb(227 169 18 / 0.8);
+  transition: filter 0.3s;
+  &:hover {
+    filter: brightness(1.05) saturate(1.08);
+  }
 }
 
 @utility hairline {

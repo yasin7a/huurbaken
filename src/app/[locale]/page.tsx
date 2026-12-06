@@ -87,9 +87,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
             <Eyebrow>{t("principle.eyebrow")}</Eyebrow>
             <blockquote className="mt-8">
               <p className="font-display text-[2rem] leading-[1.15] tracking-[-0.01em] text-ink sm:text-[2.5rem] lg:text-[3.25rem]">
-                <span className="text-beacon">“</span>
+                <span className="text-beacon-ink">“</span>
                 {t("principle.quote")}
-                <span className="text-beacon">”</span>
+                <span className="text-beacon-ink">”</span>
               </p>
             </blockquote>
             <ul className="mt-10 grid gap-4 sm:grid-cols-3">

@@ -6,7 +6,7 @@ import { STATUSES, STATUS_LABEL, type LeadStatus } from "@/lib/lead-status";
 import { deleteLead, updateStatus } from "./actions";
 
 const TONE: Record<LeadStatus, string> = {
-  new: "border-beacon bg-beacon text-paper",
+  new: "border-beacon bg-beacon text-on-beacon",
   contacted: "border-ink/30 bg-sand text-ink",
   offer_sent: "border-ink bg-night text-paper",
   closed: "border-ink/30 bg-paper text-ink",
@@ -53,7 +53,7 @@ export function StatusSelect({ id, status }: { id: string; status: LeadStatus })
         ))}
       </select>
       <span aria-live="polite" className="text-[0.6875rem] text-muted">
-        {pending ? "Saving…" : failed ? <span className="text-beacon">Not saved, try again</span> : null}
+        {pending ? "Saving…" : failed ? <span className="text-error">Not saved, try again</span> : null}
       </span>
     </div>
   );
@@ -68,7 +68,7 @@ export function DeleteButton({ id, reference }: { id: string; reference: string 
       }}
     >
       <input type="hidden" name="id" value={id} />
-      <button type="submit" className="text-xs text-muted underline-offset-4 hover:text-beacon hover:underline">
+      <button type="submit" className="text-xs text-muted underline-offset-4 hover:text-error hover:underline">
         Delete
       </button>
     </form>

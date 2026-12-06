@@ -46,7 +46,7 @@ export default async function WhatWeBuyPage({ params }: PageProps<"/[locale]/wha
           <ul className="mt-6 space-y-4">
             {notFor.map((item) => (
               <li key={item} className="flex gap-4 leading-snug text-ink/80">
-                <span aria-hidden="true" className="mt-0.5 font-display text-lg leading-none text-beacon">
+                <span aria-hidden="true" className="mt-0.5 font-display text-lg leading-none text-beacon-ink">
                   ×
                 </span>
                 {item}

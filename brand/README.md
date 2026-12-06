@@ -12,7 +12,7 @@ The mark is a lowercase **h** whose shoulder is a pitched roof. The small diamon
 | `logo-light.svg` | Logo on Night or dark photos |
 | `logo.png` | Raster export of the primary logo |
 | `mark.svg` / `mark-light.svg` | Symbol only (avatars, small spaces) |
-| `favicon.svg` | Favicon / app icon (Night tile) |
+| `favicon.svg` | Favicon / app icon (black tile, gold beacon) |
 | `favicon.ico` | 16, 32 and 48 px favicon |
 | `apple-touch-icon.png` | 180 px iOS home screen icon |
 | `icon-512.png` | 512 px icon (manifest, schema.org logo) |
@@ -23,17 +23,19 @@ Keep clear space around the logo of at least the height of the beacon diamond ×
 
 | Name | Hex | Role |
 | --- | --- | --- |
-| Ink | `#161613` | Headings and body text (15:1 on Paper) |
-| Night | `#1C1A17` | Dark sections |
-| Night Deep | `#141311` | Footer |
-| Paper | `#EFEBE3` | Page background, warm limewash |
-| Sand | `#E7E1D6` | Quiet section background |
-| Stone | `#E2DCD0` | Surfaces |
-| Beacon | `#B83B25` | Accent and calls to action (4.8:1 with Paper text, WCAG AA) |
-| Ember | `#E58A6A` | Beacon on dark backgrounds |
-| Muted | `#5F5B54` | Secondary text (5.7:1 on Paper) |
+| Paper | `#FFFFFF` | Page background |
+| Sand | `#FFF9EC` | Quiet section background |
+| Stone | `#FFF0C9` | Gold-cream surfaces |
+| Ink | `#141210` | Headings and body text (18:1 on Paper) |
+| Night | `#0F0D0A` | Dark sections |
+| Night Deep | `#0A0907` | Footer |
+| Gold | `#F2C230` | Buttons, logo beacon, accents. Buttons use a metallic gradient `#FBE08A → #F2C230 → #E3A912` with Ink text (8.9:1 at the darkest point) |
+| Gold Ink | `#8F6600` | Gold-coloured text on white (5.2:1) |
+| Gold on dark | `#FFD24A` | Gold details on Night (13:1) |
+| Muted | `#5E5A52` | Secondary text (6.9:1 on Paper) |
+| Error | `#B3261E` | Form errors only |
 
-Warm limewash, near-black ink and one terracotta accent. Photos all get the same warm, slightly desaturated grade so they read as one set.
+Pure white, deep black and one bright metallic gold. Photos all get the same warm, slightly desaturated grade so they sit naturally next to the gold.
 
 ## Typography
 

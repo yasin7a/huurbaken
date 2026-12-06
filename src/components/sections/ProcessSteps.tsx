@@ -36,7 +36,7 @@ export async function ProcessDetailed() {
     <ol className="border-t border-line">
       {steps.map((s, i) => (
         <li key={s.title} className="reveal grid gap-4 border-b border-line py-10 md:grid-cols-12 md:gap-8 lg:py-14">
-          <span className="font-display text-[4rem] leading-none text-beacon italic md:col-span-2 lg:text-[5.5rem]">{pad(i + 1)}</span>
+          <span className="font-display text-[4rem] leading-none text-beacon-ink italic md:col-span-2 lg:text-[5.5rem]">{pad(i + 1)}</span>
           <div className="md:col-span-6">
             <h3 className="text-[2rem] leading-tight lg:text-[2.5rem]">{s.title}</h3>
             <p className="mt-4 max-w-xl text-lg leading-relaxed text-ink/80">{s.body}</p>

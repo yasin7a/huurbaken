@@ -114,7 +114,7 @@ function MagneticCta({ href, children }: { href: "/sell"; children: ReactNode })
     >
       <Link
         href={href}
-        className="group inline-flex items-center gap-4 rounded-full bg-beacon px-8 py-4 text-[0.75rem] font-medium tracking-[0.22em] text-paper uppercase transition-[gap,background-color] duration-500 hover:gap-6 hover:bg-beacon-dark"
+        className="group inline-flex items-center gap-4 btn-gold rounded-full px-8 py-4 text-[0.75rem] font-medium tracking-[0.22em] text-on-beacon uppercase transition-[gap,filter] duration-500 hover:gap-6"
       >
         {children}
         <Arrow className="w-6" />

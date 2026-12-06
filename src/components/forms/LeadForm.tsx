@@ -195,7 +195,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
   if (status.kind === "done") {
     return (
       <div ref={topRef} className="scroll-mt-28 border border-ink/15 bg-white/50 p-7 sm:p-12" aria-live="polite">
-        <p className="eyebrow flex items-center gap-3 text-beacon">
+        <p className="eyebrow flex items-center gap-3 text-beacon-ink">
           <span aria-hidden="true" className="size-2.5 rotate-45 bg-beacon" />
           {t("success.eyebrow")}
         </p>
@@ -229,7 +229,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
         <button
           type="button"
           onClick={fillTestData}
-          className="mb-5 inline-flex items-center gap-2 rounded-full border border-dashed border-beacon/60 px-4 py-1.5 text-[0.6875rem] font-semibold tracking-[0.14em] text-beacon uppercase transition-colors hover:bg-beacon hover:text-paper"
+          className="mb-5 inline-flex items-center gap-2 rounded-full border border-dashed border-beacon-ink/50 px-4 py-1.5 text-[0.6875rem] font-semibold tracking-[0.14em] text-beacon-ink uppercase transition-colors hover:bg-beacon hover:text-on-beacon"
         >
           {t("fillTest")}
         </button>
@@ -242,7 +242,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
                 i === step ? "text-ink" : i < step ? "text-ink/75" : "text-muted"
               }`}
             >
-              <span className="mr-2 font-display text-sm tracking-normal text-beacon italic normal-case">{pad(i + 1)}</span>
+              <span className="mr-2 font-display text-sm tracking-normal text-beacon-ink italic normal-case">{pad(i + 1)}</span>
               <span className={i === step ? "" : "hidden sm:inline"}>{name}</span>
               <span
                 aria-hidden="true"
@@ -438,7 +438,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
                 <span className="text-[0.9375rem] leading-relaxed text-ink/80">
                   {t.rich("consent", {
                     link: (chunks) => (
-                      <Link href="/privacy" target="_blank" className="text-ink underline underline-offset-4 hover:text-beacon">
+                      <Link href="/privacy" target="_blank" className="text-ink underline underline-offset-4 hover:text-beacon-ink">
                         {chunks}
                       </Link>
                     ),
@@ -446,7 +446,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
                 </span>
               </label>
               {errors.consent && (
-                <p id="consent-error" role="alert" className="mt-2 text-sm font-medium text-beacon">
+                <p id="consent-error" role="alert" className="mt-2 text-sm font-medium text-error">
                   {err("consent")}
                 </p>
               )}
@@ -455,7 +455,7 @@ export function LeadForm({ initialType }: { initialType?: PropertyType }) {
         )}
 
         {status.kind === "error" && (
-          <p role="alert" className="mt-8 border-l-2 border-beacon bg-beacon/5 px-4 py-3 text-[0.9375rem] text-beacon-dark">
+          <p role="alert" className="mt-8 border-l-2 border-error bg-error/5 px-4 py-3 text-[0.9375rem] text-error">
             {t(`errors.${status.code}` as "errors.server", { email: CONTACT.email })}
           </p>
         )}

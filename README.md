@@ -14,7 +14,7 @@ Website for **Huurbaken**, a fictional German company that buys rented homes and
 - **A three-step lead form** that saves to Postgres (Supabase) through Prisma. It has a **"Fill in test data"** button so you can send a test lead in a few clicks.
 - **A small admin** at `/admin` (password protected) to see every lead, search, filter by status, change the status, delete test leads and export CSV.
 - **Own brand:** logo (SVG + favicon), colours and fonts, all in [`/brand`](./brand/README.md).
-- **Editorial design:** warm limewash, near-black ink and one terracotta accent. One colour grade across all photos.
+- **Editorial design:** pure white, deep black and bright metallic gold (gradient buttons). One warm colour grade across all photos.
 - **Motion** on the homepage hero: letters rise from a mask, the photo opens like a curtain with parallax, the CTA is magnetic and the numbers count up. It respects `prefers-reduced-motion`.
 - **SEO / GEO / AEO:** per-page metadata, hreflang, sitemap, JSON-LD (Organization, WebSite, FAQPage) and `llms.txt`.
 - **Checked** with axe (WCAG 2 AA) on every page at desktop and mobile size, plus an end-to-end form test against the live database.

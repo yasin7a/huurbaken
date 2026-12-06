@@ -30,7 +30,7 @@ export default async function PrivacyPage({ params }: PageProps<"/[locale]/priva
           </section>
         ))}
         <p className="border-t border-line pt-8">
-          <a href={`mailto:${CONTACT.email}`} className="font-display text-xl text-ink hover:text-beacon">
+          <a href={`mailto:${CONTACT.email}`} className="font-display text-xl text-ink hover:text-beacon-ink">
             {CONTACT.email}
           </a>
         </p>

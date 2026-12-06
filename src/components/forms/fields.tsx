@@ -3,7 +3,7 @@
 import type { InputHTMLAttributes, ReactNode, TextareaHTMLAttributes } from "react";
 
 const inputBase =
-  "w-full border-0 border-b bg-transparent px-0 py-3 text-lg text-ink placeholder:text-ink/55 transition-colors focus:border-ink focus:outline-none focus:ring-0 aria-[invalid=true]:border-beacon";
+  "w-full border-0 border-b bg-transparent px-0 py-3 text-lg text-ink placeholder:text-ink/55 transition-colors focus:border-ink focus:outline-none focus:ring-0 aria-[invalid=true]:border-error";
 
 export function FieldShell({
   id,
@@ -35,7 +35,7 @@ export function FieldShell({
         </p>
       )}
       {error && (
-        <p id={`${id}-error`} role="alert" className="mt-2 text-sm font-medium text-beacon">
+        <p id={`${id}-error`} role="alert" className="mt-2 text-sm font-medium text-error">
           {error}
         </p>
       )}
@@ -49,7 +49,7 @@ export function TextInput({ invalid, ...props }: InputHTMLAttributes<HTMLInputEl
       {...props}
       aria-invalid={invalid || undefined}
       aria-describedby={invalid ? `${props.id}-error` : `${props.id}-hint`}
-      className={`${inputBase} ${invalid ? "border-beacon" : "border-ink/30"} ${props.className ?? ""}`}
+      className={`${inputBase} ${invalid ? "border-error" : "border-ink/30"} ${props.className ?? ""}`}
     />
   );
 }
@@ -59,7 +59,7 @@ export function TextArea({ invalid, ...props }: TextareaHTMLAttributes<HTMLTextA
     <textarea
       {...props}
       aria-invalid={invalid || undefined}
-      className={`${inputBase} min-h-28 resize-y text-base leading-relaxed ${invalid ? "border-beacon" : "border-ink/30"}`}
+      className={`${inputBase} min-h-28 resize-y text-base leading-relaxed ${invalid ? "border-error" : "border-ink/30"}`}
     />
   );
 }
@@ -91,9 +91,9 @@ export function ChoiceGroup<T extends string>({
         {options.map((o) => (
           <label
             key={o.value}
-            className={`group relative flex cursor-pointer items-center justify-between gap-4 border px-5 transition-colors duration-200 has-checked:border-ink has-checked:bg-night has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-beacon ${
+            className={`group relative flex cursor-pointer items-center justify-between gap-4 border px-5 transition-colors duration-200 has-checked:border-ink has-checked:bg-night has-checked:text-paper has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-beacon-ink ${
               size === "lg" ? "py-5" : "py-3.5"
-            } ${error ? "border-beacon/60" : "border-ink/20 hover:border-ink/60"}`}
+            } ${error ? "border-error/60" : "border-ink/20 hover:border-ink/60"}`}
           >
             <input type="radio" name={name} value={o.value} checked={value === o.value} onChange={() => onChange(o.value)} className="sr-only" />
             <span>
@@ -110,7 +110,7 @@ export function ChoiceGroup<T extends string>({
         ))}
       </div>
       {error && (
-        <p id={`${name}-error`} role="alert" className="mt-2 text-sm font-medium text-beacon">
+        <p id={`${name}-error`} role="alert" className="mt-2 text-sm font-medium text-error">
           {error}
         </p>
       )}

@@ -40,7 +40,7 @@ export default async function SellPage({ params, searchParams }: PageProps<"/[lo
             <ol className="mt-6 border-t border-line">
               {after.map((line, i) => (
                 <li key={line} className="grid grid-cols-[2.5rem_1fr] border-b border-line py-5">
-                  <span className="font-display text-lg text-beacon italic">{pad(i + 1)}</span>
+                  <span className="font-display text-lg text-beacon-ink italic">{pad(i + 1)}</span>
                   <span className="leading-relaxed text-ink/80">{line}</span>
                 </li>
               ))}

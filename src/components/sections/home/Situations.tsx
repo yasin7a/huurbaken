@@ -29,7 +29,7 @@ export async function Situations() {
               key={item.title}
               className="reveal grid grid-cols-[3.5rem_1fr] gap-x-4 border-t border-line py-9 first:border-t-0 first:pt-0 sm:grid-cols-[5rem_1fr]"
             >
-              <span className="font-display text-2xl text-beacon italic">{pad(i + 1)}</span>
+              <span className="font-display text-2xl text-beacon-ink italic">{pad(i + 1)}</span>
               <div>
                 <h3 className="text-[1.75rem] leading-tight">{item.title}</h3>
                 <p className="mt-3 max-w-lg leading-relaxed text-ink/75">{item.body}</p>

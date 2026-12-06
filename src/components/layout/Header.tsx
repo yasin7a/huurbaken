@@ -129,7 +129,7 @@ export function Header() {
             {[{ href: "/" as const, key: "home" as const }, ...NAV].map((item, i) => (
               <li key={item.href}>
                 <Link href={item.href} className="flex items-baseline gap-5 py-5 font-display text-[2.25rem] leading-none text-ink">
-                  <span className="eyebrow w-6 text-beacon">{pad(i + 1)}</span>
+                  <span className="eyebrow w-6 text-beacon-ink">{pad(i + 1)}</span>
                   {t(item.key)}
                 </Link>
               </li>

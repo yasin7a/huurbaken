@@ -13,7 +13,7 @@ import { CONTACT, SITE_URL } from "@/lib/site";
 import "../globals.css";
 
 export const viewport: Viewport = {
-  themeColor: "#efebe3",
+  themeColor: "#ffffff",
 };
 
 export async function generateMetadata({ params }: LayoutProps<"/[locale]">): Promise<Metadata> {

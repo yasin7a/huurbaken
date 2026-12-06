@@ -7,8 +7,8 @@ type Props = {
 };
 
 const TONES = {
-  dark: { fg: "#161613", beacon: "#b83b25" },
-  light: { fg: "#efebe3", beacon: "#e58a6a" },
+  dark: { fg: "#141210", beacon: "#f2c230" },
+  light: { fg: "#ffffff", beacon: "#ffd24a" },
 };
 
 export function Logo({ tone = "dark", markOnly = false, className }: Props) {

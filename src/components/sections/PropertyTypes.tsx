@@ -37,7 +37,7 @@ export async function PropertyTypesGrid() {
               <p className="eyebrow text-ink/75">
                 {t(`${type}.local`)} · {t(`${type}.meta`)}
               </p>
-              <h3 className="mt-2 text-[1.75rem] leading-tight transition-colors group-hover:text-beacon">{t(`${type}.name`)}</h3>
+              <h3 className="mt-2 text-[1.75rem] leading-tight transition-colors group-hover:text-beacon-ink">{t(`${type}.name`)}</h3>
               {i === 0 && <p className="mt-3 max-w-md leading-relaxed text-ink/75">{t(`${type}.body`)}</p>}
             </div>
             <Arrow className="mt-3 w-7 shrink-0 text-ink transition-transform duration-300 group-hover:translate-x-1" />
@@ -61,7 +61,7 @@ export async function PropertyTypesList() {
             <Image src={TYPE_IMAGES[type].src} alt={TYPE_IMAGES[type].alt[locale]} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
           </div>
           <div className={`min-w-0 md:col-span-5 ${i % 2 ? "md:order-1 md:col-start-1" : "md:col-start-8"}`}>
-            <p className="font-display text-xl text-beacon italic">{pad(i + 1)}</p>
+            <p className="font-display text-xl text-beacon-ink italic">{pad(i + 1)}</p>
             <h3 className="mt-4 text-[1.875rem] leading-tight sm:text-[2.25rem]">{t(`${type}.name`)}</h3>
             <p className="eyebrow mt-3 text-ink/75">
               {t(`${type}.local`)} · {t(`${type}.meta`)}
@@ -69,7 +69,7 @@ export async function PropertyTypesList() {
             <p className="mt-6 max-w-md text-lg leading-relaxed text-ink/80">{t(`${type}.body`)}</p>
             <Link
               href={{ pathname: "/sell", query: { type } }}
-              className="eyebrow mt-8 inline-flex items-center gap-3 text-ink underline decoration-ink/30 underline-offset-[6px] hover:decoration-beacon"
+              className="eyebrow mt-8 inline-flex items-center gap-3 text-ink underline decoration-ink/30 underline-offset-[6px] hover:decoration-beacon-ink"
             >
               {tc("requestOffer")}
               <Arrow className="w-6" />

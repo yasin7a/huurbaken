@@ -65,10 +65,10 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
             <h3 className="text-2xl">{t("contactTitle")}</h3>
             <p className="mt-3 leading-relaxed text-ink/80">{t("contactBody")}</p>
             <p className="mt-6 flex flex-col gap-2 font-display text-xl text-ink">
-              <a href={CONTACT.phoneHref} className="hover:text-beacon">
+              <a href={CONTACT.phoneHref} className="hover:text-beacon-ink">
                 {CONTACT.phone}
               </a>
-              <a href={`mailto:${CONTACT.email}`} className="hover:text-beacon">
+              <a href={`mailto:${CONTACT.email}`} className="hover:text-beacon-ink">
                 {CONTACT.email}
               </a>
             </p>

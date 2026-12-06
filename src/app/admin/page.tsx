@@ -124,12 +124,12 @@ export default async function AdminPage({ searchParams }: PageProps<"/admin">) {
                   <p className={label}>Owner</p>
                   <p className="mt-1 font-medium">{l.fullName}</p>
                   <p className="truncate text-sm">
-                    <a href={`mailto:${l.email}`} className="hover:text-beacon">
+                    <a href={`mailto:${l.email}`} className="hover:text-beacon-ink">
                       {l.email}
                     </a>
                   </p>
                   <p className="text-sm">
-                    <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="hover:text-beacon">
+                    <a href={`tel:${l.phone.replace(/[^\d+]/g, "")}`} className="hover:text-beacon-ink">
                       {l.phone}
                     </a>
                     <span className="ml-2 text-xs text-muted">prefers {l.contactPreference}</span>
@@ -189,14 +189,12 @@ function Login({ error, configured }: { error: boolean; configured: boolean }) {
           className="mt-2 w-full border-b border-ink/30 bg-transparent py-2 text-lg focus:border-ink focus:outline-none"
         />
         {error && (
-          <p role="alert" className="mt-3 text-sm font-medium text-beacon">
+          <p role="alert" className="mt-3 text-sm font-medium text-error">
             Wrong password.
           </p>
         )}
-        {!configured && <p className="mt-3 text-sm text-beacon">ADMIN_PASSWORD is not set on the server.</p>}
-        <button className="mt-8 w-full rounded-full bg-beacon py-3.5 text-[0.75rem] font-semibold tracking-[0.18em] text-paper uppercase hover:bg-beacon-dark">
-          Sign in
-        </button>
+        {!configured && <p className="mt-3 text-sm text-error">ADMIN_PASSWORD is not set on the server.</p>}
+        <button className="mt-8 w-full rounded-full btn-gold py-3.5 text-[0.75rem] font-semibold tracking-[0.18em] text-on-beacon uppercase">Sign in</button>
       </form>
     </main>
   );
