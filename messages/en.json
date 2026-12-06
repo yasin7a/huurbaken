@@ -1,0 +1,514 @@
+{
+  "meta": {
+    "siteName": "Huurbaken",
+    "home": {
+      "title": "Huurbaken: sell your rented property in Germany, tenants and all",
+      "description": "Huurbaken buys rented homes and apartment buildings across Germany directly from their owners. No agent, no commission, leases stay in place. A reply within two working days."
+    },
+    "whatWeBuy": {
+      "title": "What we buy: rented homes and apartment buildings",
+      "description": "From a single rented flat to buildings with around 60 units, anywhere in Germany and in any condition. Read our criteria."
+    },
+    "howItWorks": {
+      "title": "How it works: five steps from inquiry to notary",
+      "description": "A first call within two working days, a written offer within ten, and completion at the notary. Plus the documents we ask for and who pays which costs."
+    },
+    "sell": {
+      "title": "Request an offer for your rented property",
+      "description": "Tell us about your rented property in Germany in five minutes. No obligation, and a personal reply within two working days."
+    },
+    "about": {
+      "title": "About Huurbaken and frequently asked questions",
+      "description": "Huurbaken buys rented property in Germany to keep it. How we work, what we promise you, and answers to the questions owners ask most."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "What data Huurbaken collects through the inquiry form, why, and how long we keep it."
+    }
+  },
+  "nav": {
+    "whatWeBuy": "What we buy",
+    "howItWorks": "How it works",
+    "about": "About",
+    "sell": "Request an offer",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "home": "Home",
+    "switchLabel": "NL",
+    "switchAria": "Bekijk in het Nederlands",
+    "tagline": "Direct purchase of rented property in Germany"
+  },
+  "footer": {
+    "claim": "We buy rented homes and apartment buildings across Germany, directly from their owners.",
+    "siteTitle": "Site",
+    "contactTitle": "Contact",
+    "hours": "Mon–Fri 9:00–17:30 (CET)",
+    "privacy": "Privacy",
+    "note": "Huurbaken is a fictional company created for a test assignment. Contact details are test data.",
+    "credits": "Photos via Unsplash",
+    "rights": "© {year} Huurbaken"
+  },
+  "common": {
+    "requestOffer": "Request an offer",
+    "requestOfferLong": "Request a no-obligation offer",
+    "howItWorks": "How it works",
+    "allCriteria": "All criteria",
+    "allQuestions": "All questions",
+    "responseTime": "Reply within two working days"
+  },
+  "home": {
+    "hero": {
+      "lines": [
+        "Tenants",
+        "stay.",
+        "You sell."
+      ],
+      "sub": "Direct purchase of rented property across Germany",
+      "lead": "Huurbaken buys rented homes and apartment buildings across Germany directly from their owners. Your tenants stay put, you don’t have to fix anything up, and there’s no agent involved.",
+      "imageNote": "Let\nsold\nsettled",
+      "imageNote2": "Tenants\nstay\nput",
+      "detailNote": "Light\ncalm\ncertainty",
+      "wordList": [
+        "Altbau",
+        "Neubau",
+        "Inheritance",
+        "Portfolio",
+        "All of",
+        "Germany"
+      ],
+      "numbers": [
+        {
+          "value": "02",
+          "label": "working days to our first call"
+        },
+        {
+          "value": "10",
+          "label": "working days to a written offer"
+        }
+      ],
+      "scroll": "Scroll",
+      "imageAlt": "Modern white house in soft evening light",
+      "legal": "§ 566 BGB · a sale doesn’t break a lease"
+    },
+    "situations": {
+      "eyebrow": "Sound familiar?",
+      "title": "There’s rarely one reason to sell. Usually it’s a pile-up.",
+      "items": [
+        {
+          "title": "Managing it costs more than it brings in",
+          "body": "The annual service-charge statement, a boiler that dies on a Sunday, a tenant two months behind on rent. From a distance, being a landlord quickly turns into a second job."
+        },
+        {
+          "title": "You inherited it, together with others",
+          "body": "A community of heirs has to agree on price and timing. One buyer who talks to each heir separately makes that a lot easier."
+        },
+        {
+          "title": "Major work is coming up",
+          "body": "The roof, the facade, or a heating system caught by the new GEG rules. We buy as is and do the maths on the investment ourselves."
+        },
+        {
+          "title": "The rent is below market",
+          "body": "With existing leases and the rent brake in place, many buyers walk away. We price on the rent that actually comes in today."
+        },
+        {
+          "title": "You don’t live in Germany (any more)",
+          "body": "Plenty of owners of German property live in the Netherlands or Belgium. We handle the German side; you can even sign with a notarised power of attorney."
+        }
+      ]
+    },
+    "types": {
+      "eyebrow": "What we buy",
+      "title": "From a single rented flat to a whole portfolio."
+    },
+    "process": {
+      "eyebrow": "How it works",
+      "title": "From first message to notary, in five steps.",
+      "note": "Usually six to ten weeks in total."
+    },
+    "principle": {
+      "eyebrow": "What we stand for",
+      "quote": "We buy to keep. Your tenants don’t get an investor who sells on in three years, but a landlord who stays.",
+      "points": [
+        "Leases stay exactly as they are",
+        "No luxury refits to push tenants out",
+        "Postponed maintenance simply gets done"
+      ]
+    },
+    "faq": {
+      "eyebrow": "Questions",
+      "title": "What owners ask us most."
+    },
+    "cta": {
+      "eyebrow": "Start here",
+      "title": "What kind of property are you selling?",
+      "body": "Pick a type and fill in the rest in five minutes. No obligation, and a personal reply within two working days.",
+      "other": "Something else"
+    }
+  },
+  "types": {
+    "apartment-building": {
+      "name": "Apartment building",
+      "local": "Mehrfamilienhaus",
+      "meta": "3 to 60 units",
+      "body": "Our core business. Gründerzeit, post-war or 1970s, fully or partly let."
+    },
+    "apartment": {
+      "name": "Rented flat",
+      "local": "Eigentumswohnung",
+      "meta": "From 1 unit",
+      "body": "Single flats in a WEG (owners’ association) too, as long as there’s a running lease."
+    },
+    "house": {
+      "name": "Rented family house",
+      "local": "Einfamilienhaus",
+      "meta": "Terraced, semi or detached",
+      "body": "A house let to the same family for years is exactly the kind of thing we like."
+    },
+    "mixed-use": {
+      "name": "Mixed-use building",
+      "local": "Wohn- und Geschäftshaus",
+      "meta": "Up to ~40% commercial",
+      "body": "Flats above a shop, practice or café on the ground floor."
+    },
+    "portfolio": {
+      "name": "Portfolio",
+      "local": "Portfolio",
+      "meta": "Several buildings",
+      "body": "Sell several properties in one go, even if they’re spread across different cities."
+    }
+  },
+  "process": {
+    "steps": [
+      {
+        "title": "Tell us about the property",
+        "time": "5 minutes",
+        "body": "Through the form: property type, location, number of units and how to reach you. No documents needed yet."
+      },
+      {
+        "title": "Introductory call",
+        "time": "Within 2 working days",
+        "body": "We call or email, ask about the building and the tenants, and tell you which documents we need."
+      },
+      {
+        "title": "A reasoned offer",
+        "time": "Within 10 working days",
+        "body": "In writing, with the calculation attached: which rent, which costs and which investments we’ve accounted for."
+      },
+      {
+        "title": "One viewing",
+        "time": "By appointment",
+        "body": "We look around once, including a few of the flats. We inform the tenants together with you, as their lease requires."
+      },
+      {
+        "title": "Notary and payment",
+        "time": "After 4 to 8 weeks",
+        "body": "You sign at the notary. We pay as soon as the notary declares the price due (Fälligkeitsmitteilung)."
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      {
+        "q": "Can my tenants stay?",
+        "a": "Yes. German law says ‘Kauf bricht nicht Miete’ (§ 566 BGB): the buyer takes over every running lease, deposits included. We don’t change any existing arrangements."
+      },
+      {
+        "q": "What does it cost me to sell to Huurbaken?",
+        "a": "No commission and no advisory fees. As the buyer, we pay the notary and the real estate transfer tax (Grunderwerbsteuer). Only costs that legally sit with the seller, such as clearing your own mortgage (Löschung der Grundschuld), stay with you."
+      },
+      {
+        "q": "How do you arrive at a price?",
+        "a": "We work from the rent that actually comes in now, the condition of the building, its location and the investments it will need over the coming years. You get to see that calculation, so you can compare our offer properly."
+      },
+      {
+        "q": "How fast can the sale be completed?",
+        "a": "Usually six to ten weeks from the first call to the notary. If the rent roll and land register extract are already to hand, it can be quicker."
+      },
+      {
+        "q": "Do you buy buildings that need work?",
+        "a": "Yes. Damp, an old heating system or a roof that’s due for replacement: we buy in the current condition. You don’t need to repair anything beforehand."
+      },
+      {
+        "q": "I inherited the property with others. Is that a problem?",
+        "a": "No. All heirs need to sign at the notary, but that can be done through a power of attorney. If you like, we’ll speak to each heir separately."
+      },
+      {
+        "q": "Do I have to travel to Germany for the notary?",
+        "a": "Not necessarily. You can be represented with a power of attorney drawn up or certified by a notary in your own country. We’ll walk you through it step by step."
+      },
+      {
+        "q": "Am I bound by your offer?",
+        "a": "No. Our offer is non-binding for you; a purchase agreement only exists once it’s signed at the notary. If you say no, we delete your details on request."
+      }
+    ]
+  },
+  "whatWeBuy": {
+    "eyebrow": "What we buy",
+    "title": "Buildings where people already live.",
+    "lead": "We buy rented homes and apartment buildings across Germany, in any state of repair. Below is what we look for, and also what we pass on.",
+    "typesTitle": "Five kinds of property",
+    "criteriaTitle": "What we look at",
+    "criteria": [
+      {
+        "label": "Region",
+        "value": "All of Germany. Especially active in North Rhine-Westphalia, Lower Saxony, Berlin and Saxony."
+      },
+      {
+        "label": "Size",
+        "value": "From a single flat to around 60 units per building."
+      },
+      {
+        "label": "Occupancy",
+        "value": "Fully or partly let. A few empty units are no problem."
+      },
+      {
+        "label": "Condition",
+        "value": "Anything, from freshly renovated to years of deferred maintenance."
+      },
+      {
+        "label": "Age",
+        "value": "No preference: Altbau, post-war or 1970s."
+      },
+      {
+        "label": "Owner",
+        "value": "Private owners, heirs, WEG flats and GmbHs."
+      }
+    ],
+    "notForTitle": "What we don’t buy",
+    "notFor": [
+      "New-build projects and buildings that are yet to be built",
+      "Purely commercial property: offices, shopping centres, logistics",
+      "Holiday homes and short-let properties",
+      "Undeveloped land"
+    ],
+    "notForNote": "Not sure? Fill in the form anyway. If it isn’t a fit, we’ll tell you honestly, and quickly."
+  },
+  "howItWorks": {
+    "eyebrow": "How it works",
+    "title": "How a sale to Huurbaken goes.",
+    "lead": "No auction and no parade of viewings. You deal with one person, get one offer with the reasoning behind it, and sign at the notary if you’re happy.",
+    "documentsTitle": "The documents we ask for",
+    "documentsIntro": "Not everything is needed at once. Whatever you don’t have, we’ll track down together.",
+    "documents": [
+      {
+        "name": "Rent roll",
+        "local": "Mieterliste",
+        "note": "Per unit: floor area, base rent, service charges and start date."
+      },
+      {
+        "name": "Energy certificate",
+        "local": "Energieausweis",
+        "note": "Required for a sale; if it’s missing, we’ll have one made."
+      },
+      {
+        "name": "Land register extract",
+        "local": "Grundbuchauszug",
+        "note": "Shows who owns the property and which mortgages are registered."
+      },
+      {
+        "name": "Floor plans",
+        "local": "Grundrisse & Wohnflächenberechnung",
+        "note": "Old drawings are fine."
+      },
+      {
+        "name": "Service-charge statement",
+        "local": "Nebenkostenabrechnung",
+        "note": "The latest one, or the last two."
+      },
+      {
+        "name": "Declaration of division",
+        "local": "Teilungserklärung",
+        "note": "Only for flats in a WEG."
+      }
+    ],
+    "costsTitle": "Who pays what",
+    "costs": [
+      {
+        "item": "Agent’s commission",
+        "who": "Nobody: there’s no agent"
+      },
+      {
+        "item": "Notary and land register entry",
+        "who": "Huurbaken"
+      },
+      {
+        "item": "Real estate transfer tax (Grunderwerbsteuer)",
+        "who": "Huurbaken"
+      },
+      {
+        "item": "Energy certificate, if missing",
+        "who": "Huurbaken"
+      },
+      {
+        "item": "Clearing your own mortgage",
+        "who": "You, as is customary by law"
+      }
+    ],
+    "tenantsTitle": "And the tenants?",
+    "tenantsBody": "Their lease carries on with the same rent and the same terms. Deposits transfer to us. After completion they get a letter from you and from us, with the new bank details and a fixed phone number for repairs."
+  },
+  "about": {
+    "eyebrow": "About Huurbaken",
+    "title": "A fixed point for people selling rented property.",
+    "lead": "Huur + baken: Dutch for rent + beacon. A beacon is a landmark that shows the way. That’s what we want to be for owners selling a rented building, without their tenants paying the price.",
+    "storyTitle": "Why we do this",
+    "story": [
+      "Selling a rented building is harder than it looks. Private buyers want to live in it themselves, but the tenants are already there. Investors often ask for vacant possession or a hefty discount. Owners who sell anyway soon end up with a middleman who has an agenda of their own.",
+      "Huurbaken buys with its own capital and holds properties for the long term. That lets us buy a building as it is: with tenants, with deferred maintenance, with rents that haven’t gone up in years.",
+      "We work in Dutch, German and English. Many owners of German property live in the Netherlands or Belgium, and it saves a lot of back-and-forth when you can ask your questions in your own language."
+    ],
+    "promisesTitle": "What we promise you",
+    "promises": [
+      {
+        "title": "A quick no if it isn’t a fit",
+        "body": "Better an honest no within two days than weeks of uncertainty."
+      },
+      {
+        "title": "You see how we calculate",
+        "body": "Every offer comes with the numbers. You don’t have to take our word for it."
+      },
+      {
+        "title": "No renegotiating later",
+        "body": "The offer after the viewing is the offer at the notary, unless something surfaces that you didn’t know and we couldn’t see."
+      },
+      {
+        "title": "Your tenants barely notice",
+        "body": "Same lease, same rent, one new bank account number."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "contactTitle": "Rather talk first?",
+    "contactBody": "Of course. Call or email us; you’ll speak to the same person who later works out your offer."
+  },
+  "sell": {
+    "eyebrow": "Request an offer",
+    "title": "Tell us about your property.",
+    "lead": "Three short steps, about five minutes. Our offer is non-binding and your details go nowhere else.",
+    "afterTitle": "What happens next",
+    "after": [
+      "Within two working days we call or email you, whichever you choose below.",
+      "We talk through the property, and only then ask for documents.",
+      "Within ten working days of receiving them, you have a written offer."
+    ],
+    "directTitle": "Prefer to talk directly?"
+  },
+  "form": {
+    "steps": [
+      "The property",
+      "Your situation",
+      "Contact"
+    ],
+    "stepOf": "Step {current} of {total}",
+    "optional": "optional",
+    "propertyType": "What kind of property is it?",
+    "postalCode": "Postcode",
+    "postalCodePlaceholder": "e.g. 04105",
+    "city": "Town or city",
+    "cityPlaceholder": "e.g. Leipzig",
+    "units": "Number of flats and commercial units",
+    "unitsHint": "For a single flat, enter 1.",
+    "occupancy": "Is it let?",
+    "occupancyOptions": {
+      "fully-rented": "Fully let",
+      "partly-rented": "Partly let",
+      "vacant": "Currently empty"
+    },
+    "ownership": "Who owns it?",
+    "ownershipOptions": {
+      "sole": "Just me",
+      "co-owners": "Me, with others",
+      "heirs": "Heirs (Erbengemeinschaft)",
+      "company": "A company, e.g. GmbH"
+    },
+    "timeline": "When would you like to sell?",
+    "timelineOptions": {
+      "asap": "As soon as possible",
+      "3-months": "Within 3 months",
+      "12-months": "Within a year",
+      "exploring": "Just exploring"
+    },
+    "askingPrice": "Do you have a price in mind?",
+    "askingPriceHint": "In euros. Leave blank if you’re not sure.",
+    "message": "Anything else we should know?",
+    "messagePlaceholder": "E.g. an ongoing dispute with a tenant, a recent renovation, or when you’re easiest to reach.",
+    "name": "Your name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "phoneHint": "With country code if you live outside Germany, e.g. +31.",
+    "contactPreference": "How should we get in touch?",
+    "contactPreferenceOptions": {
+      "phone": "Call me",
+      "email": "Email me"
+    },
+    "consent": "Huurbaken may use my details to contact me about this property. See the <link>privacy policy</link>.",
+    "next": "Next",
+    "back": "Back",
+    "submit": "Send inquiry",
+    "submitting": "Sending…",
+    "errors": {
+      "required": "This field is required.",
+      "choose": "Please choose an option.",
+      "postalCode": "A German postcode has five digits.",
+      "units": "Enter a number between 1 and 500.",
+      "number": "Enter a whole number.",
+      "email": "That email address doesn’t look right.",
+      "phone": "Enter a valid phone number.",
+      "consent": "We can’t contact you without your consent.",
+      "tooLong": "This is too long.",
+      "server": "Something went wrong on our side. Please try again, or email us at {email}.",
+      "rate_limited": "You’ve just sent an inquiry. We’ll be in touch soon.",
+      "network": "No connection. Check your internet and try again."
+    },
+    "success": {
+      "eyebrow": "Inquiry received",
+      "title": "Thank you, {name}.",
+      "body": "Your reference is {reference}. We’ll get in touch by {channel} within two working days.",
+      "channelPhone": "phone",
+      "channelEmail": "email",
+      "tip": "Useful to have ready, if you have them: the rent roll (Mieterliste) and the land register extract (Grundbuchauszug).",
+      "home": "Back to the homepage"
+    },
+    "fillTest": "Fill in test data"
+  },
+  "privacy": {
+    "eyebrow": "Privacy",
+    "title": "Privacy policy",
+    "updated": "Last updated: December 2026",
+    "sections": [
+      {
+        "title": "Who we are",
+        "body": "Huurbaken is a fictional company created for a test assignment. This text shows what a real privacy policy for this form would look like."
+      },
+      {
+        "title": "What we collect",
+        "body": "What you enter in the inquiry form: details about the property (type, postcode, town, number of units, occupancy), your situation (ownership, timing, optionally a price idea and a message) and your contact details (name, email, phone). We also store a one-way hashed version of your IP address to prevent abuse of the form."
+      },
+      {
+        "title": "What for",
+        "body": "Only to contact you about the possible purchase of your property and to prepare an offer. We don’t sell or share your data with third parties, and we don’t send newsletters."
+      },
+      {
+        "title": "Legal basis",
+        "body": "Your consent and taking steps at your request before entering into a contract (Art. 6(1)(a) and (b) GDPR)."
+      },
+      {
+        "title": "How long",
+        "body": "If no sale takes place, we delete your data no later than twelve months after your inquiry, or sooner if you ask."
+      },
+      {
+        "title": "Your rights",
+        "body": "You can access, correct or delete your data and withdraw your consent at any time. Just email the address below."
+      }
+    ]
+  },
+  "notFound": {
+    "title": "This page doesn’t exist (any more).",
+    "body": "The link may be out of date. You can still tell us about the property you’d like to sell, though.",
+    "home": "Go to the homepage"
+  },
+  "ctaBand": {
+    "title": "Curious what your property would fetch?",
+    "body": "Five minutes, no obligation, and a personal reply within two working days."
+  }
+}

@@ -1,0 +1,25 @@
+# Huurbaken
+
+> Huurbaken buys rented residential property in Germany directly from its owners: apartment buildings (Mehrfamilienhäuser), rented flats (Eigentumswohnungen), rented family houses, mixed-use buildings (Wohn- und Geschäftshäuser) and portfolios. Tenants stay; leases continue unchanged under § 566 BGB. The site is available in Dutch (default) and English.
+
+Note: Huurbaken is a fictional company built for a test assignment. Contact details are test data.
+
+## Key facts
+
+- Buyer: Huurbaken buys with its own capital and holds properties long term.
+- Area: all of Germany; most active in North Rhine-Westphalia, Lower Saxony, Berlin and Saxony.
+- Size: from a single rented flat to around 60 units per building; portfolios too.
+- Condition: any, including deferred maintenance. Fully or partly let.
+- Not bought: new-build projects, purely commercial property, holiday/short-let homes, undeveloped land.
+- Costs for the seller: no commission. Huurbaken pays notary, land registry and real estate transfer tax (Grunderwerbsteuer). The seller pays only for clearing their own mortgage.
+- Timing: first contact within 2 working days; written offer within 10 working days of receiving documents; usually 6–10 weeks to the notary.
+- Offers are non-binding for the owner until signed at the notary.
+
+## Pages
+
+- [Home (NL)](/nl): overview, situations, process, FAQ
+- [Home (EN)](/en)
+- [What we buy](/en/what-we-buy): property types and criteria
+- [How it works](/en/how-it-works): five steps, documents requested, who pays what
+- [About & FAQ](/en/about): principles and frequently asked questions
+- [Request an offer](/en/sell): three-step inquiry form for owners

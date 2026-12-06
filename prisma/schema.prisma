@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+/// Inquiries from property owners, sent through the website form.
+/// Check constraints and row level security live in the migration SQL (Prisma can't express them).
+model Lead {
+  id                String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  reference         String   @unique
+  createdAt         DateTime @default(now()) @map("created_at") @db.Timestamptz(6)
+  /// new | contacted | offer_sent | closed | rejected
+  status            String   @default("new")
+  locale            String
+
+  // the property
+  propertyType      String   @map("property_type")
+  postalCode        String   @map("postal_code")
+  city              String
+  units             Int
+  occupancy         String
+
+  // the situation
+  ownership         String
+  timeline          String
+  askingPriceEur    BigInt?  @map("asking_price_eur")
+  message           String?
+
+  // the owner
+  fullName          String   @map("full_name")
+  email             String
+  phone             String
+  contactPreference String   @map("contact_preference")
+  consentAt         DateTime @map("consent_at") @db.Timestamptz(6)
+
+  // attribution and abuse prevention
+  sourcePath        String?  @map("source_path")
+  utm               Json?
+  ipHash            String?  @map("ip_hash")
+  userAgent         String?  @map("user_agent")
+
+  @@index([createdAt(sort: Desc)], map: "leads_created_at_idx")
+  @@index([ipHash, createdAt(sort: Desc)], map: "leads_ip_hash_created_at_idx")
+  @@index([status], map: "leads_status_idx")
+  @@map("leads")
+}

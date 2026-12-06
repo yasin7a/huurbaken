@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #161613;
+  --color-night: #1c1a17;
+  --color-night-deep: #141311;
+  --color-paper: #efebe3;
+  --color-sand: #e7e1d6;
+  --color-stone: #e2dcd0;
+  --color-beacon: #b83b25;
+  --color-beacon-dark: #9a2f1d;
+  --color-ember: #e58a6a;
+  --color-muted: #5f5b54;
+  --color-line: rgb(22 22 19 / 0.15);
+  --color-line-light: rgb(239 235 227 / 0.16);
+
+  --ease-out-soft: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-instrument), Georgia, "Times New Roman", serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-feature-settings: "ss01", "kern";
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    @apply bg-night text-paper;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-beacon;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display text-ink;
+    font-weight: 400;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  /* "Appartementengebouw" etc. overflow on phones otherwise */
+  @media (max-width: 640px) {
+    h1,
+    h2,
+    h3 {
+      hyphens: auto;
+      overflow-wrap: anywhere;
+    }
+  }
+}
+
+@utility shell {
+  @apply mx-auto w-full max-w-[1360px] px-5 sm:px-8 lg:px-12;
+}
+
+@utility eyebrow {
+  @apply text-[0.6875rem] font-medium tracking-[0.22em] uppercase;
+}
+
+@utility display-xl {
+  @apply font-display leading-[0.92] tracking-[-0.01em];
+  font-size: clamp(3.2rem, 6.6vw, 6.6rem);
+}
+
+@utility display-lg {
+  @apply font-display leading-[0.98] tracking-[-0.005em];
+  font-size: clamp(2.75rem, 5.6vw, 5.25rem);
+}
+
+@utility display-md {
+  @apply font-display leading-[1.04] tracking-normal;
+  font-size: clamp(2.25rem, 4vw, 3.75rem);
+}
+
+@utility hairline {
+  @apply border-line;
+}
+
+/* css-only reveal, browsers without view() just show everything */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@keyframes settle {
+  from {
+    transform: scale(1.06);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .settle {
+    animation: settle 1.8s var(--ease-out-soft) both;
+  }
+}
+
+details > summary {
+  list-style: none;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
